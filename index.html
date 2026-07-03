@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Milk Selling App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🥛 Milk Selling App</h1>
+  </header>
+
+  <main>
+    <!-- Add Customer -->
+    <section>
+      <h2>Add Customer</h2>
+      <input id="custName" placeholder="Name">
+      <input id="custPhone" placeholder="Phone">
+      <button onclick="addCustomer()">Add</button>
+    </section>
+
+    <!-- Daily Entry -->
+    <section>
+      <h2>Daily Entry</h2>
+      <select id="entryCustomer"></select>
+      <input type="number" id="liters" placeholder="Liters">
+      <select id="time">
+        <option>Morning</option>
+        <option>Evening</option>
+      </select>
+      <input type="number" id="paid" placeholder="Paid Amount (optional)">
+      <button onclick="addEntry()">Save</button>
+    </section>
+
+    <!-- Date Filter -->
+    <section>
+      <h2>Filter by Date</h2>
+      <input type="date" id="filterDate">
+      <button onclick="filterByDate()">Show Entries</button>
+      <button onclick="renderCustomers()">Show All</button>
+    </section>
+
+    <!-- Customers List -->
+    <section>
+      <h2>Customer Records</h2>
+      <div id="records"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
